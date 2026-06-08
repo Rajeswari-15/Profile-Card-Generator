@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Profile Generator</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Create Your Profile Card ✨</h1>
+
+<div class="form-box">
+
+<input id="name"
+placeholder="Enter Name">
+
+<textarea id="bio"
+placeholder="Enter Bio"></textarea>
+
+<input id="image"
+placeholder="Paste Image URL">
+
+<input id="skills"
+placeholder="Skills (comma separated)">
+
+<input id="linkedin"
+placeholder="LinkedIn URL">
+
+<button onclick="generateProfile()">
+
+Generate Profile
+
+</button>
+
+</div>
+
+<div id="profileCard"></div>
+
+</div>
+
+<script src="{{ url_for(
+'static',
+filename='script.js') }}">
+</script>
+
+</body>
+</html>
